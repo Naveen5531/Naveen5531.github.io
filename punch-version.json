@@ -1,13 +1,13 @@
 {
-  "versionCode": 80,
-  "versionName": "9.5",
-  "date": "10 Nov 2026",
-  "size": 2470066,
+  "versionCode": 81,
+  "versionName": "9.6",
+  "date": "27 Nov 2026",
+  "size": 2470758,
   "url": "https://naveen5531.github.io/Punch.apk",
-  "notes": "Optional holiday (OH) everywhere; weekly off change stays; Admin can mark any day.",
+  "notes": "Expenses added on another phone or login now show up within seconds.",
   "list": [
-    "Optional holiday (OH) in Admin Set status, request approval, Attendance and Apply leave.",
-    "Changing weekly offs now saves online, so it no longer jumps back.",
-    "Admin can mark any day, including old weeks and days with a check-in."
+    "Expenses added on another phone or login appear within seconds.",
+    "Deleted expenses stay deleted on every phone.",
+    "Adding an expense no longer fails silently after a sign-in refresh."
   ]
 }
