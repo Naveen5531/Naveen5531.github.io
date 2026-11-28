@@ -1,13 +1,13 @@
 {
-  "versionCode": 81,
-  "versionName": "9.6",
-  "date": "27 Nov 2026",
+  "versionCode": 82,
+  "versionName": "9.7",
+  "date": "28 Nov 2026",
   "size": 2470758,
   "url": "https://naveen5531.github.io/Punch.apk",
-  "notes": "Expenses added on another phone or login now show up within seconds.",
+  "notes": "Fixes the update screen still showing 9.5 after updating. Includes the live expenses sync from 9.6.",
   "list": [
+    "After updating, Punch now shows its real version instead of offering the same update again.",
     "Expenses added on another phone or login appear within seconds.",
-    "Deleted expenses stay deleted on every phone.",
-    "Adding an expense no longer fails silently after a sign-in refresh."
+    "Deleted expenses stay deleted on every phone."
   ]
 }
